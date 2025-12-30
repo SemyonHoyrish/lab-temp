@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence version="3.0" xmlns="https://jakarta.ee/xml/ns/persistence">
+<!--    <persistence-unit name="MyPU" transaction-type="JTA">-->
+<!--        <jta-data-source>java:/MyDS</jta-data-source>   &lt;!&ndash; or java:jboss/datasources/ExampleDS &ndash;&gt;-->
+<!--        <properties>-->
+<!--            <property name="hibernate.hbm2ddl.auto" value="update"/>-->
+<!--            &lt;!&ndash; other hibernate properties &ndash;&gt;-->
+<!--        </properties>-->
+<!--    </persistence-unit>-->
+
+    <persistence-unit name="default" transaction-type="JTA">
+<!--        <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>-->
+        <jta-data-source>java:/MyPostgresDS</jta-data-source>
+
+<!--                <exclude-unlisted-classes>false</exclude-unlisted-classes>-->
+
+        <class>itmo.semyonhoyrish.entities.DotEntity</class>
+        <class>itmo.semyonhoyrish.entities.UserEntity</class>
+
+        <properties>
+            <property name="hibernate.hbm2ddl.auto" value="update"/>
+            <property name="hibernate.dialect" value="org.hibernate.dialect.PostgreSQLDialect"/>
+<!--            <property name="hibernate.show_sql" value="true"/>-->
+
+
+<!--            <property name="jakarta.persistence.schema-generation.database.action"-->
+<!--                      value="none"/>-->
+<!--                        <property name="eclipselink.ddl-generation" value="create-or-extend-tables"/>-->
+
+<!--            <property name="jakarta.persistence.schema-generation.database.action" value="none"/>-->
+
+<!--            <property name="eclipselink.target-server" value="JBoss"/>-->
+
+<!--            <property name="eclipselink.ddl-generation" value="create-or-extend-tables"/>-->
+<!--            <property name="eclipselink.ddl-generation" value="none"/>-->
+
+
+<!--            <property name="eclipselink.ddl-generation.output-mode" value="both"/>-->
+<!--            <property name="eclipselink.application-location" value="${jboss.server.temp.dir}"/>-->
+<!--            <property name="eclipselink.create-ddl-jdbc-file-name" value="createDDL.sql"/>-->
+
+<!--            <property name="eclipselink.weaving" value="static"/>-->
+<!--            <property name="eclipselink.target-server" value="WildFly"/>-->
+
+<!--            <property name="eclipselink.ddl-generation" value="none"/>-->
+
+            <!--            <property name="javax.persistence.jdbc.driver" value="org.postgresql.Driver"/>-->
+            <!--            <property name="javax.persistence.jdbc.url" value="jdbc:postgresql://localhost:5432/lab3"/>-->
+            <!--            <property name="javax.persistence.jdbc.user" value="postgres"/>-->
+            <!--            <property name="javax.persistence.jdbc.password" value="postgres"/>-->
+        </properties>
+    </persistence-unit>
+</persistence>

@@ -1,0 +1,1 @@
+cp ./target/backend-1.0-SNAPSHOT.war ../wildfly-38.0.1.Final/standalone/deployments/ROOT.war

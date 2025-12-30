@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&display=swap');
+
+:root {
+    --color-background: #D4D4D4;
+    --color-white: #FFFFFF;
+    --color-light: #7181A4;
+    --color-medium: #4E618D;
+    --color-dark: #293249;
+    --color-red: #801818;
+
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Audiowide", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+
+    background-color: var(--color-background);
+}
+
+
+
+
+
